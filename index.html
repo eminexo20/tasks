@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="./index.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTML Master Guide</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>HTML Master Guide</h1>
+    <p>HTML elementlərinin tam izahı və nümunələri</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#text">Mətn & Başlıqlar</a></li>
+      <li><a href="#lists">Siyahılar</a></li>
+      <li><a href="#links">Linklər</a></li>
+      <li><a href="#images">Şəkillər</a></li>
+      <li><a href="#tables">Cədvəllər</a></li>
+      <li><a href="#forms">Formlar</a></li>
+      <li><a href="#semantics">Semantik taglar</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="text">
+      <h2>Mətn & Başlıqlar</h2>
+      <h1>Başlıq 1</h1>
+      <p><strong>Qalın</strong> və <em>kursiv</em> mətn nümunəsi.</p>
+    </section>
+
+    <section id="lists">
+      <h2>Siyahılar</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+      <ol>
+        <li>Başla</li>
+        <li>Öyrən</li>
+        <li>Tətbiq et</li>
+      </ol>
+    </section>
+
+    <section id="links">
+      <h2>Linklər</h2>
+      <a href="https://developer.mozilla.org/">MDN Web Docs</a>
+    </section>
+
+    <section id="images">
+      <h2>Şəkillər</h2>
+      <img src="https://via.placeholder.com/150" alt="Nümunə şəkil" />
+    </section>
+
+    <section id="tables">
+      <h2>Cədvəl</h2>
+      <table>
+        <tr><th>Ad</th><th>Yaş</th></tr>
+        <tr><td>Emin</td><td>21</td></tr>
+        <tr><td>Aysel</td><td>22</td></tr>
+      </table>
+    </section>
+
+    <section id="forms">
+      <h2>Formlar</h2>
+      <form>
+        <label for="name">Ad:</label>
+        <input type="text" id="name" name="name" />
+        <br />
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" />
+        <br />
+        <input type="submit" value="Göndər" />
+      </form>
+    </section>
+
+    <section id="semantics">
+      <h2>Semantik taglar</h2>
+      <article>
+        <h3>Məqalə başlığı</h3>
+        <p>Bu bir semantik <code>&lt;article&gt;</code> nümunəsidir.</p>
+      </article>
+      <aside>
+        <p>Yan məlumatlar üçün <code>&lt;aside&gt;</code> istifadə olunur.</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Emin tərəfindən hazırlanıb</p>
+  </footer>
+</body>
+</html>
